@@ -29,7 +29,7 @@
 ## ⚡ TL;DR (30 seconds)
 
 - 🎯 **What I do**: Build **grounded LLM systems**: hybrid-search RAG, LangGraph multi-agent pipelines, MCP servers, with Spring Boot / FastAPI backends behind them
-- 💼 **Experience**: Software Engineer Intern @ **Lifetrenz** · Gen AI Intern @ **Dr. Reddy's Foundation** · Frontend Dev on **Infosys.com** @ NeoSOFT (2,200+ pages, WCAG 2.1 AA)
+- 💼 **Experience**: Applied AI Engineer @ **Lifetrenz** · Gen AI Intern @ **Dr. Reddy's Foundation** · Frontend Dev on **Infosys.com** @ NeoSOFT (2,200+ pages, WCAG 2.1 AA)
 - 🏆 **Proof**: Shipped at **both rounds** of the Amadeus × Contentstack "Beyond GenAI" hackathon · **Neo4j Certified Professional** · 4 **Anthropic** certifications · Open Source Connect India 2026
 - 🧪 **Engineering bar**: 237 tests on the rate-limiter · retrieval evals in Context Layer · LangSmith tracing · human-in-the-loop AI QA
 - 📍 **Where**: Bengaluru · open to **Gen AI / AI Engineer** roles · [LinkedIn](https://www.linkedin.com/in/molakathala-vinay-kumar-reddy/) · [Email](mailto:vinaykumarreddy467@gmail.com)
@@ -45,7 +45,7 @@ vinay@bengaluru:~$ whoami --verbose
 
 ```yaml
 name:        Vinay Kumar Reddy Molakathala
-role:        Gen AI Engineer  ·  Software Engineer Intern @ Lifetrenz
+role:        Applied AI Engineer @ Lifetrenz
 location:    Bengaluru, India 🇮🇳
 mission:     "Make LLMs grounded, measurable, and actually useful in production."
 
@@ -55,7 +55,7 @@ currently:
   learning:  inference economics, agent evals, GraphRAG
 
 journey:
-  - 2026.09 → now   : Software Engineer Intern      @ Lifetrenz
+  - 2026.09 → now   : Applied AI Engineer          @ Lifetrenz
   - 2026.04 → 2026.08: Gen AI Intern                 @ Dr. Reddy's Foundation
   - 2025.07 → 2025.12: Frontend Developer (Infosys.com) @ NeoSOFT   # 2,200+ pages · WCAG 2.1 AA · AI Text-to-Speech
   - 2025.03 → 2025.06: Java Full-Stack Trainee       @ EduBridge
