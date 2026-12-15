@@ -19,6 +19,13 @@ README = ROOT / "README.md"
 LINKEDIN = ROOT / "data" / "linkedin.json"
 HERO_SVGS = [ROOT / "assets" / "hero-terminal.svg", ROOT / "assets" / "hero-terminal-mobile.svg"]
 SKIP = {USER, "practice", "StudentManagement", "MultiAgents"}
+# Repos that are personal, tutorial or duplicate work: counted in the stats, never featured in "Latest Ships".
+NOT_FEATURED = {"mimu-birthday-", "linux-hero", "portfolio", "portfolioDesign", "portfolio-Design", "Vinay-portfolio",
+                "Love", "movies1", "Saas", "FirstAutomation", "patterns", "student", "js", "learning-series",
+                "neetcode-submissions", "Gen_AI_Notes", "Python_Gen_AI_Practice"}
+# GitHub guesses the language from file sizes (Context_Layer shows as HTML) and some repos lack a description.
+LANG_OVERRIDE = {"Context_Layer": "Python"}
+DESC_OVERRIDE = {"Context_Layer": "Persistent, model-agnostic project memory for AI coding agents: MCP + SurrealDB"}
 SHIPS = 6
 
 
@@ -53,13 +60,16 @@ def main():
     repos = [r for r in api(f"/users/{USER}/repos?per_page=100&type=owner&sort=pushed")
              if not r["fork"] and r["name"] not in SKIP and r["size"] > 0]
 
+    featured = [r for r in repos
+                if r["name"] not in NOT_FEATURED and (r["description"] or r["name"] in DESC_OVERRIDE)]
     rows = []
-    for i, r in enumerate(repos[:SHIPS]):
+    for i, r in enumerate(featured[:SHIPS]):
         dot = "🟢" if i == 0 else "🟣"
-        desc = r["description"] or "—"
+        desc = DESC_OVERRIDE.get(r["name"]) or r["description"]
         if len(desc) > 110:
             desc = desc[:107].rstrip() + "…"
-        rows.append(f"- {dot} **[{r['name']}]({r['html_url']})** · `{r['language'] or '—'}` · <sub>pushed {ago(r['pushed_at'])}</sub><br/>"
+        lang = LANG_OVERRIDE.get(r["name"]) or r["language"] or "—"
+        rows.append(f"- {dot} **[{r['name']}]({r['html_url']})** · `{lang}` · <sub>pushed {ago(r['pushed_at'])}</sub><br/>"
                     f"<sub>{desc}</sub>")
 
     langs = Counter(r["language"] for r in repos if r["language"])

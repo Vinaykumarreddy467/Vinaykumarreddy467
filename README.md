@@ -4,20 +4,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Vinaykumarreddy467">
-    <picture>
-      <source media="(max-width: 600px)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=15&duration=2800&pause=900&color=A06CD5&center=true&vCenter=true&width=340&height=40&lines=I+build+LLM+systems+that+cite.;Hybrid+search+%E2%80%A2+RRF+%E2%80%A2+pgvector;LangGraph+multi-agent+pipelines;MCP+servers+so+agents+remember;Ship.+Measure.+Learn+in+public."/>
-      <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=2800&pause=900&color=A06CD5&center=true&vCenter=true&multiline=false&width=720&height=45&lines=I+build+LLM+systems+that+cite+their+sources.;Hybrid+search+%E2%80%A2+RRF+%E2%80%A2+pgvector+%E2%80%A2+GraphRAG;Multi-agent+graphs+with+LangGraph+%2B+LangSmith;Writing+MCP+servers+so+agents+never+forget;Spring+Boot+%2B+FastAPI+%E2%80%94+production+backends;Ship.+Measure.+Learn+in+public." width="100%" alt="Typing SVG"/>
-    </picture>
-  </a>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/molakathala-vinay-kumar-reddy/"><img src="https://img.shields.io/badge/LinkedIn-1,247_followers-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.linkedin.com/in/molakathala-vinay-kumar-reddy/recent-activity/all/"><img src="https://img.shields.io/badge/✍️_Posts-39_on_LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn posts"></a>
   <a href="mailto:vinaykumarreddy467@gmail.com"><img src="https://img.shields.io/badge/Email-Say_hi-D44638?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://portfolio-pink-gamma-k8pt11kzv1.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"></a>
-  <img src="https://komarev.com/ghpvc/?username=Vinaykumarreddy467&color=8e44ad&style=for-the-badge&label=VISITORS" alt="Visitors">
 </p>
 
 <p align="center">
@@ -103,7 +93,7 @@ fun_fact: "My reaction latency at meetup quizzes is higher than the inference la
 ### 🧠 [Context Layer](https://github.com/Vinaykumarreddy467/Context_Layer)
 > *"AI work loses momentum when the conversation gets too long, the model changes, or you switch platforms."*
 
-Persistent, model-agnostic project memory for AI coding agents. Structured handoffs in **SurrealDB**, **17 MCP tools**, full-text + vector + hybrid search, token-budgeted context assembly, handoff lineage and a **retrieval-evaluation harness**.
+Persistent, model-agnostic project memory for AI coding agents. Structured handoffs in **SurrealDB**, **19 MCP tools**, full-text + vector + hybrid search, token-budgeted context assembly, handoff lineage and a **retrieval-evaluation harness**.
 
 ![](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![](https://img.shields.io/badge/MCP-191919?style=flat-square&logo=anthropic&logoColor=white) ![](https://img.shields.io/badge/SurrealDB-FF00A0?style=flat-square&logo=surrealdb&logoColor=white)
 
@@ -165,8 +155,102 @@ Generates positive, negative, validation, boundary and business-rule cases, then
 - [E-Commerce Website](https://github.com/Vinaykumarreddy467/E-Commerce_Website): 30+ endpoints, JWT RBAC, Razorpay payments <sub>`Spring Boot, React`</sub>
 - [Insight Admin Panel](https://github.com/Vinaykumarreddy467/insight-admin-panel): Full-stack admin dashboard <sub>`Spring Boot, Angular`</sub>
 - [ZymSync](https://github.com/Vinaykumarreddy467/Zym-Management-System): Gym management system <sub>`Spring Boot, Angular`</sub>
-- [SympAI](https://github.com/Vinaykumarreddy467/Sympai) · [🟢 live](https://sym-ai-v8.vercel.app): Symptom-based disease prediction (85% accuracy) <sub>`Flask, scikit-learn`</sub>
+- [SympAI](https://github.com/Vinaykumarreddy467/Sympai): Symptom-based disease prediction (85% accuracy) <sub>`Flask, scikit-learn`</sub>
 - [AI Travel Planner](https://github.com/Vinaykumarreddy467/Travel_Planner): 🐣 Where it all started: my first Gen AI project <sub>`FastAPI, Groq`</sub>
+
+</details>
+
+<!-- ═══════════════════════════  RESULTS  ═══════════════════════════ -->
+
+## 📊 Results (numbers from the repos, not adjectives)
+
+| Project | What was measured | Result |
+|---|---|---|
+| 🛡️ [Redis rate limiter](https://github.com/Vinaykumarreddy467/redis-api-rate-limiting-ddos-protection-poc) | Limit of 100 on `GET /api/products`, 150 requests sent | **100 allowed, 50 rejected**; first `429` at request **#101** with `Retry-After` and `X-RateLimit-*` headers |
+| 🛡️ Redis rate limiter | Same limit, two separate JVMs on one Redis | **60 requests split across both**, counted in **one shared key**, so the limit is global, not per instance |
+| 🛡️ Redis rate limiter | Automated tests (Testcontainers runs a real Redis) | **153 backend + 84 frontend = 237 passing**, 0 failures |
+| 🧠 [Context Layer](https://github.com/Vinaykumarreddy467/Context_Layer) | Hybrid search, top-5, on a 6-handoff deterministic fixture | hit rate **1.000**, mean recall **1.000**, MRR **0.917**, mean precision **0.200** |
+| 🌐 [Portfolio](https://portfolio-pink-gamma-k8pt11kzv1.vercel.app) | Its built-in search (BM25 + vector, in the browser) graded on 68 test questions, 9 of which have no answer | **100%** found in top 6, **97%** recall@6, MRR **0.87**, **100%** correct "no answer" on the 9 unanswerable questions |
+| 📚 [Knowledge Base](https://github.com/Vinaykumarreddy467/knowledge-base-management-system) | Ingestion defaults | **1,200-char chunks, 150 overlap**, embedded locally with Ollama (`nomic-embed-text-v2-moe`) |
+
+<sub>Honest scope: the Context Layer baseline is a small fixture meant to catch retrieval regressions, not a large-corpus benchmark. The rate limiter is a single-node-Redis proof of concept; its README lists the limits.</sub>
+
+<!-- ═══════════════════════════  ARCHITECTURE  ═══════════════════════════ -->
+
+## 🏗️ Architecture
+
+<details open>
+<summary><b>🧠 Context Layer: memory that survives a new session or a different model</b></summary>
+
+```mermaid
+flowchart LR
+    A["Coding agent<br/>(MCP client)"] -- "MCP over stdio" --> S["context_layer.server<br/>19 MCP tools"]
+    N["Scripts / non-MCP agents"] -- HTTP --> H["api_server.py"]
+    S --> C["core<br/>handoffs · decision ledger<br/>token-budgeted context"]
+    H --> C
+    AD["Lifecycle adapters<br/>start · edit · compact · end"] --> S
+    C --> DB[("SurrealDB<br/>full-text + vector indexes")]
+    C --> E["FastEmbed<br/>local embeddings"]
+```
+
+</details>
+
+<details>
+<summary><b>🛡️ Redis rate limiter: one counter shared by every instance</b></summary>
+
+```mermaid
+flowchart TD
+    R["Incoming request"] --> F["Rate-limit filter"]
+    F --> P["Resolve policy<br/>route + method"]
+    P --> I["Resolve identity<br/>IP · user · key"]
+    I --> X{"Redis INCR<br/>ratelimit:policy:identity"}
+    X -- "count ≤ limit" --> OK["Controller → 2xx"]
+    X -- "count > limit" --> T["429 + Retry-After<br/>+ X-RateLimit-* headers"]
+    X -- "Redis down" --> M{"Policy failure mode"}
+    M -- "fail-open<br/>(catalogue routes)" --> OK
+    M -- "fail-closed<br/>(credential routes)" --> U["503"]
+```
+
+</details>
+
+<details>
+<summary><b>✈️ Travel Assistant: deterministic LangGraph, not a free-roaming agent</b></summary>
+
+```mermaid
+flowchart LR
+    Q["'Plan me a trip'"] --> RT["Router<br/>LLM structured extraction"]
+    RT --> FL["Flight agent<br/>Duffel"]
+    RT --> HO["Hotel agent<br/>Duffel stays"]
+    RT --> AC["Activity agent<br/>OpenTripMap"]
+    RT --> WX["Weather agent<br/>OpenWeather"]
+    FL --> CP["Itinerary composer<br/>day-by-day plan + budget"]
+    HO --> CP
+    AC --> CP
+    WX --> CP
+    CP --> OUT["Budget-aware itinerary"]
+    LLM["Groq (dual-key failover)<br/>Ollama offline fallback"] -.-> RT
+    LLM -.-> CP
+```
+
+</details>
+
+<details>
+<summary><b>🔎 Enterprise RAG: hybrid retrieval with tunable fusion</b></summary>
+
+```mermaid
+flowchart LR
+    D["PDF · DOCX · MD · TXT"] --> DL["Docling<br/>layout-aware extraction"]
+    DL --> SP["Chunk + overlap"]
+    SP --> EM["Embeddings"]
+    EM --> CH[("ChromaDB<br/>dense")]
+    SP --> BM[("BM25<br/>sparse")]
+    Q["Question"] --> CH
+    Q --> BM
+    CH --> RRF["Reciprocal Rank Fusion<br/>live weight + c sliders"]
+    BM --> RRF
+    RRF --> LLM["LLM answer"]
+    LLM --> ANS["Answer with source citations"]
+```
 
 </details>
 
@@ -175,12 +259,12 @@ Generates positive, negative, validation, boundary and business-rule cases, then
 ## 🛰️ Latest Ships <sub><sup>🤖 auto-updated daily by a GitHub Action</sup></sub>
 
 <!-- LATEST_SHIPS:START -->
-- 🟢 **[Context_Layer](https://github.com/Vinaykumarreddy467/Context_Layer)** · `HTML` · <sub>pushed 8 days ago</sub><br/><sub>—</sub>
-- 🟣 **[voice-assistant](https://github.com/Vinaykumarreddy467/voice-assistant)** · `Python` · <sub>pushed 8 days ago</sub><br/><sub>Offline real-time dictation for the Linux desktop, powered by Whisper</sub>
-- 🟣 **[linux-hero](https://github.com/Vinaykumarreddy467/linux-hero)** · `JavaScript` · <sub>pushed 28 days ago</sub><br/><sub>—</sub>
-- 🟣 **[portfolio](https://github.com/Vinaykumarreddy467/portfolio)** · `TypeScript` · <sub>pushed 29 days ago</sub><br/><sub>—</sub>
-- 🟣 **[mimu-birthday-](https://github.com/Vinaykumarreddy467/mimu-birthday-)** · `HTML` · <sub>pushed 1 mo ago</sub><br/><sub>—</sub>
+- 🟢 **[Context_Layer](https://github.com/Vinaykumarreddy467/Context_Layer)** · `Python` · <sub>pushed 9 days ago</sub><br/><sub>Persistent, model-agnostic project memory for AI coding agents: MCP + SurrealDB</sub>
+- 🟣 **[voice-assistant](https://github.com/Vinaykumarreddy467/voice-assistant)** · `Python` · <sub>pushed 9 days ago</sub><br/><sub>Offline real-time dictation for the Linux desktop, powered by Whisper</sub>
 - 🟣 **[quickbite-coo-dashboard](https://github.com/Vinaykumarreddy467/quickbite-coo-dashboard)** · `Python` · <sub>pushed 1 mo ago</sub><br/><sub>Streamlit + Snowflake Cortex AI dashboard: root-cause analysis of QuickBite's Sep-Oct 2026 refund spike</sub>
+- 🟣 **[scale-blueprint-lab](https://github.com/Vinaykumarreddy467/scale-blueprint-lab)** · `JavaScript` · <sub>pushed 1 mo ago</sub><br/><sub>Learn system design by watching it run: live simulations + Swiggy, Uber, Netflix, IRCTC case studies</sub>
+- 🟣 **[langchain4j-rag-document-ingestion](https://github.com/Vinaykumarreddy467/langchain4j-rag-document-ingestion)** · `Java` · <sub>pushed 2 mo ago</sub><br/><sub>Java RAG ingestion pipeline: extracts text from PDF, Word, PowerPoint, Excel, HTML, Markdown and text files…</sub>
+- 🟣 **[task-manager](https://github.com/Vinaykumarreddy467/task-manager)** · `JavaScript` · <sub>pushed 2 mo ago</sub><br/><sub>Task Manager - Spring Boot + Angular task tracking with AI-assisted QA test-case generation via Groq, Gemin…</sub>
 <!-- LATEST_SHIPS:END -->
 
 <!-- ═══════════════════════════  ARSENAL  ═══════════════════════════ -->
@@ -231,21 +315,8 @@ Generates positive, negative, validation, boundary and business-rule cases, then
 ## 📡 Telemetry
 
 <!-- PULSE:START -->
-<p align="center"><sub>📦 <b>53</b> original repos &nbsp;·&nbsp; ⭐ <b>3</b> stars &nbsp;·&nbsp; ✍️ <b>39</b> LinkedIn posts &nbsp;·&nbsp; 🧠 most-used: <code>HTML</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>TypeScript</code> &nbsp;·&nbsp; 🤖 auto-updated 14 Dec 2026</sub></p>
+<p align="center"><sub>📦 <b>53</b> original repos &nbsp;·&nbsp; ⭐ <b>3</b> stars &nbsp;·&nbsp; ✍️ <b>39</b> LinkedIn posts &nbsp;·&nbsp; 🧠 most-used: <code>HTML</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>TypeScript</code> &nbsp;·&nbsp; 🤖 auto-updated 15 Dec 2026</sub></p>
 <!-- PULSE:END -->
-
-<p align="center">
-  <img width="410" src="https://github-readme-stats.vercel.app/api?username=Vinaykumarreddy467&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&title_color=a06cd5&icon_color=a06cd5" alt="stats"/>
-  <img width="410" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vinaykumarreddy467&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=a06cd5" alt="languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Vinaykumarreddy467&theme=tokyonight&hide_border=true&ring=A06CD5&fire=A06CD5&currStreakLabel=A06CD5" alt="streak"/>
-</p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Vinaykumarreddy467/Vinaykumarreddy467/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" alt="3D contribution skyline"/>
-</p>
 
 <p align="center">
   <picture>
@@ -261,6 +332,3 @@ Generates positive, negative, validation, boundary and business-rule cases, then
   <sub>If you're building something where LLMs need to be <i>right</i>, not just fluent, let's talk.</sub>
 </p>
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8e44ad,50:302b63,100:0f0c29&height=120&section=footer" width="100%" alt="footer"/>
-</p>
