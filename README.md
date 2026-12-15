@@ -171,6 +171,7 @@ Generates positive, negative, validation, boundary and business-rule cases, then
 | 🛡️ Redis rate limiter | Automated tests (Testcontainers runs a real Redis) | **153 backend + 84 frontend = 237 passing**, 0 failures |
 | 🧠 [Context Layer](https://github.com/Vinaykumarreddy467/Context_Layer) | Hybrid search, top-5, on a 6-handoff deterministic fixture | hit rate **1.000**, mean recall **1.000**, MRR **0.917**, mean precision **0.200** |
 | 🌐 [Portfolio](https://portfolio-pink-gamma-k8pt11kzv1.vercel.app) | Its built-in search (BM25 + vector, in the browser) graded on 68 test questions, 9 of which have no answer | **100%** found in top 6, **97%** recall@6, MRR **0.87**, **100%** correct "no answer" on the 9 unanswerable questions |
+| 🎙️ [Voice assistant](https://github.com/Vinaykumarreddy467/voice-assistant) | Offline dictation on a laptop CPU (Intel i5-8365U): 73 LibriSpeech clips, 1,150 words | Parakeet engine **2.9% word error rate** at **0.36× real time**, vs 5.8% for Whisper small.en; reproducible with `voice bench` |
 | 📚 [Knowledge Base](https://github.com/Vinaykumarreddy467/knowledge-base-management-system) | Ingestion defaults | **1,200-char chunks, 150 overlap**, embedded locally with Ollama (`nomic-embed-text-v2-moe`) |
 
 <sub>Honest scope: the Context Layer baseline is a small fixture meant to catch retrieval regressions, not a large-corpus benchmark. The rate limiter is a single-node-Redis proof of concept; its README lists the limits.</sub>
