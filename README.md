@@ -260,7 +260,7 @@ flowchart LR
 ## 🛰️ Latest Ships <sub><sup>🤖 auto-updated daily by a GitHub Action</sup></sub>
 
 <!-- LATEST_SHIPS:START -->
-- 🟢 **[Context_Layer](https://github.com/Vinaykumarreddy467/Context_Layer)** · `Python` · <sub>pushed 25 days ago</sub><br/><sub>Persistent, model-agnostic project memory for AI coding agents: MCP + SurrealDB</sub>
+- 🟢 **[Context_Layer](https://github.com/Vinaykumarreddy467/Context_Layer)** · `Python` · <sub>pushed 26 days ago</sub><br/><sub>Persistent, model-agnostic project memory for AI coding agents: MCP + SurrealDB</sub>
 - 🟣 **[voice-assistant](https://github.com/Vinaykumarreddy467/voice-assistant)** · `Python` · <sub>pushed 26 days ago</sub><br/><sub>Offline real-time dictation for the Linux desktop, powered by Whisper</sub>
 - 🟣 **[quickbite-coo-dashboard](https://github.com/Vinaykumarreddy467/quickbite-coo-dashboard)** · `Python` · <sub>pushed 2 mo ago</sub><br/><sub>Streamlit + Snowflake Cortex AI dashboard: root-cause analysis of QuickBite's Sep-Oct 2026 refund spike</sub>
 - 🟣 **[scale-blueprint-lab](https://github.com/Vinaykumarreddy467/scale-blueprint-lab)** · `JavaScript` · <sub>pushed 2 mo ago</sub><br/><sub>Learn system design by watching it run: live simulations + Swiggy, Uber, Netflix, IRCTC case studies</sub>
@@ -316,7 +316,7 @@ flowchart LR
 ## 📡 Telemetry
 
 <!-- PULSE:START -->
-<p align="center"><sub>📦 <b>53</b> original repos &nbsp;·&nbsp; ⭐ <b>3</b> stars &nbsp;·&nbsp; ✍️ <b>39</b> LinkedIn posts &nbsp;·&nbsp; 🧠 most-used: <code>HTML</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>TypeScript</code> &nbsp;·&nbsp; 🤖 auto-updated 01 Jan 2027</sub></p>
+<p align="center"><sub>📦 <b>53</b> original repos &nbsp;·&nbsp; ⭐ <b>3</b> stars &nbsp;·&nbsp; ✍️ <b>39</b> LinkedIn posts &nbsp;·&nbsp; 🧠 most-used: <code>HTML</code> · <code>JavaScript</code> · <code>Java</code> · <code>Python</code> · <code>TypeScript</code> &nbsp;·&nbsp; 🤖 auto-updated 02 Jan 2027</sub></p>
 <!-- PULSE:END -->
 
 <p align="center">
